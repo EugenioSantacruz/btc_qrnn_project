@@ -1,0 +1,8 @@
+ tensorflow[and-cuda]==2.18.1
+tensorflow-quantum==0.7.6
+cirq
+numpy
+pandas
+matplotlib
+scikit-learn
+openpyxl

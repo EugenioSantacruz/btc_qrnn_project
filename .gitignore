@@ -1,0 +1,20 @@
+# Archivos Markdown (documentación personal)
+*.md
+
+# Entorno virtual de Python
+venv/
+__pycache__/
+*.pyc
+
+# Datos pesados
+data/
+
+# Texto extraído del PDF
+tfg_text.txt
+
+# Docker
+.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db
