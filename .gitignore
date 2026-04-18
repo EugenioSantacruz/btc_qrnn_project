@@ -6,9 +6,6 @@ venv/
 __pycache__/
 *.pyc
 
-# Datos pesados
-data/
-
 # Texto extraído del PDF
 tfg_text.txt
 
